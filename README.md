@@ -6,6 +6,33 @@
 </p>
 <p align="center"><a href="#project-navigation"><img alt="Explore" src="https://img.shields.io/badge/EXPLORE-PROJECT-0f766e?style=for-the-badge"></a> <a href="#project-documentation"><img alt="Documentation" src="https://img.shields.io/badge/READ-DOCUMENTATION-2563eb?style=for-the-badge"></a> <a href="https://github.com/VamshiKrishnaMacha/iris-flower-classification/issues"><img alt="Issues" src="https://img.shields.io/badge/OPEN-ISSUES-334155?style=for-the-badge"></a></p>
 
+## From problem to solution
+
+<p align="center"><img src="assets/cinematic-storyboard.svg" width="100%" alt="Measure a flower. Predict its species. — conceptual three-stage walkthrough"></p>
+
+### The problem
+
+Species can share overlapping flower measurements, so a single measurement may be insufficient to distinguish them reliably.
+
+### The solution
+
+The notebook removes the identifier, encodes the species target and compares k-NN, SVM, decision tree and random forest models using 10-fold cross-validation. GridSearchCV explores neighbor counts 1–29.
+
+### Understand the implementation
+
+| Component | Technical explanation |
+|---|---|
+| **Features** | Sepal and petal length and width. |
+| **Evaluation** | 70/30 train/test split, classification report, confusion matrix and cross-validation. |
+| **Selection** | Grid search over k and random forest feature importance. |
+| **Next** | Nested CV and scaling inside a Pipeline; avoid using the same folds for selection and final performance estimation. |
+
+<p align="center"><a href="notebooks/iris_classification.ipynb"><img alt="Notebook" src="https://img.shields.io/badge/Notebook-0f766e?style=for-the-badge"></a> <a href="#results"><img alt="Historical results" src="https://img.shields.io/badge/Historical%20results-315ca8?style=for-the-badge"></a></p>
+
+*Flower shapes and scatter points are illustrative, not the actual Iris measurements. Existing reported scores are not rerun.*
+
+---
+
 ## Engineering case study
 
 <p align="center"><img src="docs/capability-map.svg" alt="Supervised Learning Benchmark capability map" width="100%"></p>
