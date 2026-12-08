@@ -102,6 +102,11 @@ This project demonstrates the complete machine learning workflow—from explorat
 
 ## Results
 
+<p align="center"><img src="docs/project-analysis.svg" alt="MODEL COMPARISON / IRIS" width="100%"></p>
+
+*Reported cross-validation results from the existing project documentation; the chart does not represent a new experiment.*
+
+
 ### Model Comparison (10-Fold Cross-Validation)
 
 | Model | CV Accuracy |
