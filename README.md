@@ -1,3 +1,40 @@
+<p align="center"><img src="docs/portfolio-banner.svg" alt="Iris Flower Classification — project workflow" width="100%"></p>
+<p align="center">
+  <img alt="Python" src="https://img.shields.io/badge/Python-0f3452?style=for-the-badge">
+  <img alt="scikit-learn" src="https://img.shields.io/badge/scikit-learn-0f3452?style=for-the-badge">
+  <img alt="pandas" src="https://img.shields.io/badge/pandas-0f3452?style=for-the-badge">
+</p>
+<p align="center"><a href="#project-navigation"><img alt="Explore" src="https://img.shields.io/badge/EXPLORE-PROJECT-0f766e?style=for-the-badge"></a> <a href="#project-documentation"><img alt="Documentation" src="https://img.shields.io/badge/READ-DOCUMENTATION-2563eb?style=for-the-badge"></a> <a href="https://github.com/VamshiKrishnaMacha/iris-flower-classification/issues"><img alt="Issues" src="https://img.shields.io/badge/OPEN-ISSUES-334155?style=for-the-badge"></a></p>
+
+## Project navigation
+
+150 samples · 4 features · 3 species.
+
+The results below are previously documented notebook results; they have not been independently rerun in this documentation update.
+
+[data](data/) · [notebooks](notebooks/) · [src](src/) · [tests](tests/) · [requirements.txt](requirements.txt) · [LICENSE](LICENSE)
+
+```mermaid
+flowchart LR
+ A["Flower measurements"] --> B["Model comparison"] --> C["Species prediction"]
+```
+
+<details open><summary><b>Repository map — selected files</b></summary>
+
+```text
+├── data/
+├── notebooks/
+├── src/
+├── tests/
+├── requirements.txt
+└── LICENSE
+```
+</details>
+
+**Keywords:** Python · scikit-learn · pandas · Flower measurements · Model comparison · Species prediction
+
+## Project documentation
+
 # Iris Flower Classification 🌸
 
 [![Python](https://img.shields.io/badge/Python-3.9%2B-blue)](https://www.python.org/)
@@ -155,4 +192,5 @@ This project is licensed under the MIT License—see the [LICENSE](LICENSE) file
 ---
 
 **Author:** Vamshi Krishna Macha
+
 
