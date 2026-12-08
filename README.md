@@ -6,6 +6,31 @@
 </p>
 <p align="center"><a href="#project-navigation"><img alt="Explore" src="https://img.shields.io/badge/EXPLORE-PROJECT-0f766e?style=for-the-badge"></a> <a href="#project-documentation"><img alt="Documentation" src="https://img.shields.io/badge/READ-DOCUMENTATION-2563eb?style=for-the-badge"></a> <a href="https://github.com/VamshiKrishnaMacha/iris-flower-classification/issues"><img alt="Issues" src="https://img.shields.io/badge/OPEN-ISSUES-334155?style=for-the-badge"></a></p>
 
+## Engineering case study
+
+<p align="center"><img src="docs/capability-map.svg" alt="Supervised Learning Benchmark capability map" width="100%"></p>
+
+A compact multiclass classification benchmark demonstrating the relationship between model complexity, inductive bias and experimental validation.
+
+### Implementation evidence
+
+| Competency | Repository evidence |
+|---|---|
+| **Feature representation** | Remove the identifier, encode species, use four morphological measurements. |
+| **Model families** | k-nearest neighbors, CART decision tree, support vector classification, random forest. |
+| **Selection protocol** | 10-fold cross-validation and grid search over neighbor counts 1–29. |
+| **Diagnostics** | Accuracy, classification report, confusion matrix and random forest feature importance. |
+
+### Validation and engineering roadmap
+
+Previously documented 98% tuned CV accuracy is a historical notebook result, not a new benchmark. Hyperparameter selection and performance estimation on the same CV folds can be optimistic; nested CV or a locked test set is preferable. Add scaling within a Pipeline for distance-based models, stratified splits and fixed seeds for stochastic estimators.
+
+### Technical competencies and search keywords
+
+Multiclass Classification, Supervised Learning, k-Nearest Neighbors, Support Vector Machines, Decision Trees, Random Forest, Ensemble Learning, Hyperparameter Optimization, GridSearchCV, Cross-Validation, Confusion Matrix, Precision, Recall, F1-Score, Feature Importance, Statistical Generalization.
+
+---
+
 ## Project navigation
 
 150 samples · 4 features · 3 species.
